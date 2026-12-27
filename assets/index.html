@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DepoRep — Caso de estudio | Augusto Porcel de Peralta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-950 text-slate-100 antialiased">
+
+    <!-- Hero -->
+    <header class="max-w-4xl mx-auto px-6 pt-20 pb-12">
+        <p class="text-sm uppercase tracking-widest text-amber-400 mb-3">Caso de estudio</p>
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+            DepoRep — Plataforma de e-commerce B2B/B2C en producción
+        </h1>
+        <p class="mt-4 text-slate-300 text-lg">
+            Augusto Porcel de Peralta · Full-stack Developer ·
+            Next.js / React / TypeScript / FastAPI / PostgreSQL
+        </p>
+        <p class="mt-6 text-slate-400 max-w-2xl">
+            Construí una plataforma completa desde cero hasta etapa piloto,
+            con desarrollo asistido por IA y decisiones de arquitectura propias.
+        </p>
+        <div class="mt-8 flex gap-4">
+            <a href="https://deporep.vercel.app" target="_blank"
+                class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold px-5 py-3 rounded-lg">
+                Ver demo en vivo
+            </a>
+            <a href="https://github.com/AugustoPorceldePeralta" target="_blank"
+                class="border border-slate-700 hover:border-slate-500 px-5 py-3 rounded-lg">
+                GitHub
+            </a>
+        </div>
+    </header>
+
+    <!-- El problema -->
+    <section class="max-w-4xl mx-auto px-6 py-12 border-t border-slate-800">
+        <h2 class="text-2xl font-semibold mb-4">El problema</h2>
+        <p class="text-slate-300">
+            Las pymes necesitan vender a consumidores y negociar con otros nodos en un mismo lugar,
+            pero las soluciones existentes separan los canales B2B y B2C en herramientas distintas.
+            DepoRep unifica ambos canales con un modelo de suscripción y comisiones.
+        </p>
+    </section>
+
+    <!-- Mi rol -->
+    <section class="max-w-4xl mx-auto px-6 py-12 border-t border-slate-800">
+        <h2 class="text-2xl font-semibold mb-4">Mi rol</h2>
+        <p class="text-slate-300">
+            Fundador técnico. Arquitectura, backend, frontend, deploy.
+            Desarrollo asistido por IA (DeepSeek) para acelerar scaffolding e iteración de UI,
+            manteniendo las decisiones de arquitectura, modelo de datos y lógica de negocio.
+        </p>
+    </section>
+
+    <!-- Stack -->
+    <section class="max-w-4xl mx-auto px-6 py-12 border-t border-slate-800">
+        <h2 class="text-2xl font-semibold mb-4">Stack</h2>
+        <ul class="grid md:grid-cols-2 gap-3 text-slate-300">
+            <li>Next.js 16 (App Router) — frontend, SSR, deploy en Vercel</li>
+            <li>React 19 + TypeScript — componentes tipados</li>
+            <li>Tailwind CSS — sistema de diseño</li>
+            <li>FastAPI + Pydantic + SQLAlchemy Async — API REST</li>
+            <li>PostgreSQL — persistencia</li>
+            <li>Vercel (frontend) · Render (backend)</li>
+        </ul>
+    </section>
+
+    <!-- Qué está funcionando -->
+    <section class="max-w-4xl mx-auto px-6 py-12 border-t border-slate-800">
+        <h2 class="text-2xl font-semibold mb-4">Qué está funcionando (verificado en vivo)</h2>
+        <ul class="list-disc list-inside text-slate-300 space-y-2">
+            <li>Registro y login con roles diferenciados (admin / empresa / consumidor)</li>
+            <li>Flujo de pago manual con confirmación</li>
+            <li>Suscripción de cortesía activable por admin</li>
+            <li>Catálogo B2C con checkout</li>
+            <li>Dashboard con análisis de ventas y exportación a Excel</li>
+            <li>Panel de administración</li>
+        </ul>
+    </section>
+
+    <!-- Desafíos técnicos -->
+    <section class="max-w-4xl mx-auto px-6 py-12 border-t border-slate-800">
+        <h2 class="text-2xl font-semibold mb-4">Desafíos técnicos que resolví</h2>
+        <ol class="list-decimal list-inside text-slate-300 space-y-3">
+            <li><strong>Modelo de roles:</strong> tres tipos de usuario con permisos distintos sobre los mismos
+                recursos.</li>
+            <li><strong>Estado de suscripciones:</strong> pago manual + cortesía + vencimiento, sin pasarela automática.
+            </li>
+            <li><strong>Pipeline de assets:</strong> SVG generados por herramientas externas que no compilaban;
+                diagnóstico de extensión duplicada y metadatos propietarios; corrección y deploy limpio.</li>
+        </ol>
+    </section>
+
+    <!-- Capturas -->
+    <section class="max-w-4xl mx-auto px-6 py-12 border-t border-slate-800">
+        <h2 class="text-2xl font-semibold mb-6">Capturas del sistema</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <figure>
+                <img src="/assets/login.png" alt="Login" class="rounded-lg border border-slate-800" />
+                <figcaption class="text-sm text-slate-400 mt-2">Login con logo DepoRep</figcaption>
+            </figure>
+            <figure>
+                <img src="/assets/dashboard-admin.png" alt="Dashboard admin"
+                    class="rounded-lg border border-slate-800" />
+                <figcaption class="text-sm text-slate-400 mt-2">Dashboard rol admin</figcaption>
+            </figure>
+            <!-- agregar más capturas acá -->
+        </div>
+    </section>
+
+    <!-- Cómo trabajo con IA -->
+    <section class="max-w-4xl mx-auto px-6 py-12 border-t border-slate-800">
+        <h2 class="text-2xl font-semibold mb-4">Cómo trabajo con IA</h2>
+        <p class="text-slate-300 mb-4">
+            Uso IA (DeepSeek, Copilot) como acelerador de desarrollo, no como reemplazo del criterio técnico.
+        </p>
+        <ul class="list-disc list-inside text-slate-300 space-y-2">
+            <li><strong>Delegado a la IA:</strong> scaffolding de componentes, boilerplate de rutas, prompts para
+                assets, iteración rápida de UI.</li>
+            <li><strong>Decidido por mí:</strong> modelo de datos, arquitectura de roles, lógica de suscripciones,
+                criterio de qué se queda y qué se tira.</li>
+            <li><strong>Ejemplo de corrección:</strong> el pipeline de logos — diagnóstico de extensión
+                <code>.png.png</code> duplicada y SVG con metadatos propietarios; corrección y deploy limpio en Vercel.
+            </li>
+        </ul>
+    </section>
+
+    <!-- Qué haría diferente -->
+    <section class="max-w-4xl mx-auto px-6 py-12 border-t border-slate-800">
+        <h2 class="text-2xl font-semibold mb-4">Qué haría diferente</h2>
+        <ul class="list-disc list-inside text-slate-300 space-y-2">
+            <li>Tests end-to-end antes del primer deploy, no después.</li>
+            <li>Estandarizar nombres de assets desde el día uno.</li>
+        </ul>
+    </section>
+
+    <!-- Contacto -->
+    <footer class="max-w-4xl mx-auto px-6 py-16 border-t border-slate-800">
+        <h2 class="text-2xl font-semibold mb-4">Contacto</h2>
+        <p class="text-slate-300">
+            Email: <a href="mailto:csrpordeper@gmail.com"
+                class="text-amber-400 underline">csrpordeper@gmail.com</a><br />
+            GitHub: <a href="https://github.com/TU-USUARIO"
+                class="text-amber-400 underline">github.com/TU-USUARIO</a><br />
+            LinkedIn: <a href="https://www.linkedin.com/in/c%C3%A9sar-augusto-porcel-de-peralta/"
+                class="text-amber-400 underline">linkedin.com/in/TU-PERFIL</a>
+        </p>
+        <p class="text-xs text-slate-500 mt-8">
+            DepoRep es un proyecto en etapa piloto. Las capturas usan datos de prueba.
+        </p>
+    </footer>
+
+</body>
+
+</html>

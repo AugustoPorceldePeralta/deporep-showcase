@@ -1,0 +1,15 @@
+# DepoRep — Showcase
+
+Caso de estudio de DepoRep, una plataforma de e-commerce B2B/B2C en etapa piloto.
+
+- Demo en vivo: https://deporep.vercel.app
+- Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS, FastAPI, Pydantic, SQLAlchemy Async, PostgreSQL.
+- Desarrollo asistido por IA (DeepSeek), con decisiones de arquitectura y lógica de negocio propias.
+
+## Sobre este repo
+Este repositorio contiene únicamente el escaparate público del proyecto.
+El código fuente de la plataforma es privado por motivos comerciales.
+
+## Contacto
+Augusto Porcel de Peralta — csrpordeper@gmail.com
+![alt text](vincularse_a_nodo.png) ![alt text](compras_B2C.png) ![alt text](dasboard-admin..png) ![alt text](dashboard_cons.final.png) ![alt text](Login.png) ![alt text](login_B2C.png) ![alt text](registro_init.png)
